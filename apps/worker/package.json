@@ -11,7 +11,7 @@
     "unit": "vitest run"
   },
   "dependencies": {
-    "@better-auth/expo": "1.7.7",
+    "@better-auth/expo": "1.7.31",
     "@better-auth/utils": "0.4.2",
     "@bradford-tech/supabase-integrity-attest": "^0.8.2",
     "@murmur/protocol": "workspace:*",
